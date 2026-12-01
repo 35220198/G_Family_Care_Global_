@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /tools/
 Disallow: /js/admin-auth.js
 
-Sitemap: https://www.gfamilycare.com/sitemap.xml
+Sitemap: https://lfmedicalclinic.com/sitemap.xml
