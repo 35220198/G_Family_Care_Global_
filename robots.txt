@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /tools/
-Disallow: /js/admin-auth.js
-
-Sitemap: https://lfmedicalclinic.com/sitemap.xml
