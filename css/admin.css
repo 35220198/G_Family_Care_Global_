@@ -126,8 +126,10 @@ body,
 }
 
 .login-logo img {
-  height: 48px;
+  height: 56px;
   width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 .login-brand {

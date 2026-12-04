@@ -210,7 +210,7 @@
           <i class="fas fa-user-nurse"></i>
         </div>
         <div>
-          <div style="font-weight:700;font-size:13.5px;line-height:1.25;">G Family Medical Clinic AI Care Assistant</div>
+          <div style="font-weight:700;font-size:13.5px;">G Family Medical Clinic AI Care Assistant</div>
           <div style="font-size:10.5px;color:#a7f3d0;">General Health &amp; Clinic Support</div>
         </div>
       </div>
@@ -270,7 +270,7 @@
     const svcText = ctx.services.map(s => `- ${s.name}: ${s.summary}`).join("\n");
     const faqText = ctx.faqs.map(f => `Q: ${f.q}\nA: ${f.a}`).join("\n\n");
     return [
-      `You are the G Family Medical Clinic AI Care Assistant for ${ctx.clinicName}, led by CEO ${ctx.ceo} under Dr. Roger's clinical medicine oversight.`,
+      `You are the AI Care Assistant for ${ctx.clinicName}, led by CEO ${ctx.ceo} under Dr. Roger's clinical medicine oversight.`,
       `Location: ${ctx.address}`,
       `24/7 Phone: ${ctx.phoneDisplay} | WhatsApp: ${ctx.whatsappDisplay} | Email: ${ctx.email}`,
       `24/7 On-Call Status: ${ctx.oncallAvailable ? "Currently Available 24/7" : "Busy — call line for dispatch"} (${ctx.oncallDesc})`,
@@ -328,7 +328,7 @@
     }
 
     if (/^(hi|hello|hey|good morning|good afternoon|good evening|habari|jambo)\b/.test(q)) {
-      return `Hello! I'm the <strong>G Family Medical Clinic AI Care Assistant</strong>. Welcome to <strong>${escapeHtml(ctx.clinicName)}</strong>. You can ask me general health and wellness questions (such as blood pressure, diabetes, fever, wound care, or senior safety) as well as anything about our home care services, house calls, and 24/7 on-call team.`;
+      return `Hello! Welcome to <strong>${escapeHtml(ctx.clinicName)}</strong>. You can ask me general health and wellness questions (such as blood pressure, diabetes, fever, wound care, or senior safety) as well as anything about our home care services, house calls, and 24/7 on-call team.`;
     }
 
     return `Thank you for your question. While I can share general health guidance and clinic information, our licensed clinicians can give you personalized medical advice.<br><br>• <strong>24/7 Clinical Line:</strong> <a href="tel:${ctx.phoneRaw}">${escapeHtml(ctx.phoneDisplay)}</a><br>• <strong>WhatsApp Care Team:</strong> <a href="https://wa.me/${ctx.whatsappRaw}" target="_blank" rel="noopener noreferrer">${escapeHtml(ctx.whatsappDisplay)}</a><br>• Or <a href="#contact">request a free home care consultation</a>.`;
@@ -378,7 +378,7 @@
   }
 
   appendMessage(
-    `Welcome to <strong>${escapeHtml(initialCtx.clinicName)}</strong>! I'm the G Family Medical Clinic AI Care Assistant. Ask me general health and wellness questions or anything about our home care services, 24/7 house calls, and Kiambu Town clinic.`,
+    `Welcome to <strong>${escapeHtml(initialCtx.clinicName)}</strong>! Ask me general health and wellness questions or anything about our home care services, 24/7 house calls, and Kiambu Town clinic.`,
     "bot"
   );
 

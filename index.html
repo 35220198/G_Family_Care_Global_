@@ -9,19 +9,18 @@
 <meta content="home care services, elderly care, personal care, in-home care, medical home care, house calls, care coordination, 24/7 medical support" name="keywords"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 <meta content="telephone=yes" name="format-detection"/>
-<meta content="https://www.gfamilycare.com/images/logo-512.png" property="og:image"/>
+<meta content="https://lfmedicalclinic.com/images/logo-512.png" property="og:image"/>
 <meta content="G Family Medical Clinic logo" property="og:image:alt"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="G Family Medical Clinic | Compassionate Home Care" name="twitter:title"/>
 <meta content="Compassionate, professional home care, elderly care, house calls and care coordination." name="twitter:description"/>
-<meta content="https://www.gfamilycare.com/images/logo-512.png" name="twitter:image"/>
+<meta content="https://lfmedicalclinic.com/images/logo-512.png" name="twitter:image"/>
 <meta content="G Family Medical Clinic provides compassionate personal care, medical care, house calls, elderly care, advice and coordination, and on-call medical service." name="description"/>
 <meta content="index,follow,max-image-preview:large" name="robots"/>
-<link href="https://www.gfamilycare.com/" rel="canonical"/>
-<meta content="website" property="og:type"/><meta content="G Family Medical Clinic - Dr. Roger's" property="og:title"/><meta content="Compassionate Care. Professional Support. Peace of Mind." property="og:description"/><meta content="https://www.gfamilycare.com/" property="og:url"/><meta content="G Family Medical Clinic" property="og:site_name"/><meta content="summary_large_image" name="twitter:card"/>
-<meta content="https://www.gfamilycare.com/" name="twitter:url"/>
-<meta content="https://www.gfamilycare.com/images/logo-512.png" property="og:image:secure_url"/>
-<meta content="image/png" property="og:image:type"/>
+<link href="https://lfmedicalclinic.com/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="G Family Medical Clinic - Dr. Roger's" property="og:title"/><meta content="Compassionate Care. Professional Support. Peace of Mind." property="og:description"/><meta content="https://lfmedicalclinic.com/" property="og:url"/><meta content="G Family Medical Clinic" property="og:site_name"/><meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://lfmedicalclinic.com/" name="twitter:url"/>
+<meta content="https://lfmedicalclinic.com/images/logo-512.png" property="og:image:secure_url"/>
 <meta content="512" property="og:image:width"/>
 <meta content="512" property="og:image:height"/>
 <title>G Family Medical Clinic | Compassionate Home &amp; Medical Care</title>
@@ -29,22 +28,21 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
 <link rel="icon" href="favicon.ico" sizes="any"/>
 <link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png"/>
-<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
-<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
 <link rel="shortcut icon" href="favicon.ico"/>
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png"/>
 <link rel="manifest" href="manifest.webmanifest"/>
+<meta name="theme-color" content="#0b2c59"/>
 <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
         body { font-family: 'Poppins', sans-serif; }
 
-        /* Logo sweep, scale, hover and rotation effects */
+        /* Logo: static & well-fitted. Hover effect only (no scaling / rotating) */
         .brand-logo {
             position: relative;
             display: block;
-            transform-origin: center;
-            transition: transform .65s cubic-bezier(.2,.8,.2,1), filter .45s ease;
-            animation: logoScaleRotate 6s ease-in-out infinite;
+            max-width: 100%;
+            object-fit: contain;
+            transition: filter .45s ease;
         }
 
         .brand-logo-wrap {
@@ -52,6 +50,8 @@
             display: inline-block;
             overflow: hidden;
             border-radius: 10px;
+            max-width: 100%;
+            line-height: 0;
         }
 
         .brand-logo-wrap::after {
@@ -70,29 +70,30 @@
                 transparent 100%
             );
             transform: skewX(-20deg);
-            animation: logoSweep 4.5s ease-in-out infinite;
             pointer-events: none;
         }
 
-        .brand-logo-wrap:hover .brand-logo {
-            transform: scale(1.08) rotate(4deg);
-            filter: drop-shadow(0 8px 14px rgba(2,44,34,.20));
-            animation-play-state: paused;
+        .brand-logo-wrap:hover::after,
+        .brand-logo-wrap:focus-visible::after {
+            animation: logoSweep .9s ease-out 1;
+        }
+
+        .brand-logo-wrap:hover .brand-logo,
+        .brand-logo-wrap:focus-visible .brand-logo {
+            filter: drop-shadow(0 6px 12px rgba(2,44,34,.22));
         }
 
         @keyframes logoSweep {
-            0%, 45% { left: -120%; }
-            70%, 100% { left: 160%; }
+            from { left: -120%; }
+            to   { left: 160%; }
         }
 
-        @keyframes logoScaleRotate {
-            0%, 100% { transform: scale(1) rotate(0deg); }
-            50% { transform: scale(1.025) rotate(-1deg); }
+        @media (max-width: 400px) {
+            #brand-logo-img { height: 3rem; }
         }
 
         @media(prefers-reduced-motion:reduce){
-            .brand-logo { animation: none; }
-            .brand-logo-wrap::after { animation: none; }
+            .brand-logo-wrap::after { animation: none !important; }
         }
     
   .social-link:focus-visible {
@@ -779,17 +780,16 @@ section{position:relative;z-index:1}
 .mobile-toggle{display:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.ambient-bubbles,.cursor-dot,.cursor-ring{display:none!important}.marquee-track{animation:none!important}*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeHealthCare","name":"G Family Medical Clinic - Dr. Roger's","url":"https://www.gfamilycare.com/","logo":"https://www.gfamilycare.com/images/logo-512.png","image":"https://www.gfamilycare.com/images/logo-512.png","telephone":"+254704420485","email":"info@gfamilycare.com","address":{"@type":"PostalAddress","streetAddress":"Next to Faulu","addressLocality":"Kiambu Town","addressRegion":"Kiambu County","postalCode":"00900","addressCountry":"KE"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeHealthCare","name":"G Family Medical Clinic - Dr. Roger's","url":"https://lfmedicalclinic.com/","logo":"https://lfmedicalclinic.com/images/logo-512.png","image":"https://lfmedicalclinic.com/images/logo.png","slogan":"Quality Health Care For You","telephone":"+254704420485","email":"info@gfamilycare.com","address":{"@type":"PostalAddress","streetAddress":"Next to Faulu","addressLocality":"Kiambu Town","addressRegion":"Kiambu County","postalCode":"00900","addressCountry":"KE"}}</script>
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"WebSite",
   "name":"G Family Medical Clinic",
-  "image":"https://www.gfamilycare.com/images/logo-512.png",
-  "url":"https://www.gfamilycare.com/",
+  "url":"https://lfmedicalclinic.com/",
   "potentialAction":{
     "@type":"SearchAction",
-    "target":"https://www.gfamilycare.com/?q={search_term_string}",
+    "target":"https://lfmedicalclinic.com/?q={search_term_string}",
     "query-input":"required name=search_term_string"
   }
 }
@@ -950,13 +950,28 @@ section{position:relative;z-index:1}
   }
 
   .social-links {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: .75rem;
-    align-items: center;
+    align-items: stretch;
+    max-width: 26rem;
+  }
+  .social-links .social-link {
+    min-width: 0;
+    padding: .6rem .85rem;
+  }
+  .social-links .social-label {
+    min-width: 0;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .social-links .social-icon {
+    flex: none;
+    width: 1.25rem;
+    text-align: center;
   }
   .social-link {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: .55rem;
     text-decoration: none;
@@ -971,7 +986,7 @@ section{position:relative;z-index:1}
   }
   .social-link:hover,
   .social-link:focus-visible {
-    transform: scale(1.12);
+    transform: scale(1.05);
     box-shadow: 0 14px 30px rgba(0, 0, 0, .22);
   }
   .social-label {
@@ -1016,7 +1031,7 @@ section{position:relative;z-index:1}
   #form-status:not(:empty){padding:.85rem 1rem;border-radius:12px;background:#ecfdf5;border:1px solid #a7f3d0}
   .section-eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#047857}
   .premium-divider{height:1px;background:linear-gradient(90deg,transparent,rgba(4,120,87,.22),transparent)}
-  @media(max-width:640px){.hero-cta{width:100%}.social-link:hover,.social-link:focus-visible{transform:scale(1.06)}}
+  @media(max-width:640px){.hero-cta{width:100%}.social-link:hover,.social-link:focus-visible{transform:scale(1.03)}}
   /* Homepage announcement banner */
   #gf-announcement{background:linear-gradient(90deg,#0b2c59,#123f78 55%,#0b2c59);color:#e8f0fb;border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 6px 20px rgba(11,44,89,.18)}
   #gf-announcement.hidden{display:none}
@@ -1121,7 +1136,7 @@ section{position:relative;z-index:1}
 <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
 <div class="flex items-center gap-3">
 <a class="flex items-center gap-3 brand-logo-wrap" href="index.html" aria-label="G Family Medical Clinic home">
-<img alt="G Family Medical Clinic Logo" class="h-16 w-auto object-contain brand-logo" decoding="async" width="640" height="250" id="brand-logo-img" src="images/logo.png"/>
+<img alt="G Family Medical Clinic Logo" class="h-16 w-auto object-contain brand-logo" decoding="async" width="960" height="375" id="brand-logo-img" src="images/logo.png"/>
 </a>
 </div>
 <nav aria-label="Primary navigation" class="hidden md:flex gap-6 font-medium text-gray-600">
@@ -1456,7 +1471,7 @@ section{position:relative;z-index:1}
 <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center text-lg"><i class="fas fa-globe"></i></div>
 <div>
 <p class="text-xs font-bold text-gray-400 uppercase tracking-wide">Official Platform Web</p>
-<p class="text-sm font-medium text-gray-800">www.gfamilycare.com</p>
+<p class="text-sm font-medium text-gray-800">lfmedicalclinic.com</p>
 </div>
 </div>
 </div>
@@ -1598,7 +1613,7 @@ section{position:relative;z-index:1}
 <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 border-b border-emerald-800 pb-10 mb-10 text-left">
 <!-- Brand Column -->
 <div class="space-y-4">
-<span class="brand-logo-wrap bg-white p-1 rounded"><img alt="G Family Medical Clinic Logo" class="h-14 w-auto object-contain brand-logo" decoding="async" width="640" height="250" src="images/logo.png"/></span>
+<span class="brand-logo-wrap bg-white p-1 rounded"><img alt="G Family Medical Clinic Logo" class="h-14 w-auto object-contain brand-logo" decoding="async" width="960" height="375" src="images/logo.png"/></span>
 <h4 class="text-md font-bold uppercase tracking-wider text-amber-400">G Family Medical Clinic</h4>
 <p class="text-xs text-emerald-200/70 leading-relaxed">
                     Under the professional programmatic oversight of Dr. Roger's clinical care directives, we deliver high-quality home care services tailored to maximize safety, independence, and personal well-being.
@@ -1845,7 +1860,7 @@ G.FAMILY CARE — FREE SEO / PRODUCTION CHECKLIST
 3. Create /robots.txt containing:
    User-agent: *
    Allow: /
-   Sitemap: https://www.gfamilycare.com/sitemap.xml
+   Sitemap: https://lfmedicalclinic.com/sitemap.xml
 4. Create /sitemap.xml with the live canonical URL and submit it to Google Search Console and Bing Webmaster Tools.
 5. Create a real privacy policy and terms page before collecting enquiries.
 6. The care form currently prepares a WhatsApp enquiry to +254 (720) 886-526 and does not store submissions. Add a secure backend/CRM later if you need database records, automated email notifications or reporting.
